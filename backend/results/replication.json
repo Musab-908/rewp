@@ -1,0 +1,54 @@
+{
+ "models": {
+  "KNN": {
+   "status": "pending",
+   "note": "needs Meteostat weather (Colab)"
+  },
+  "xLSTM": {
+   "status": "pending"
+  },
+  "LSTM": {
+   "status": "pending"
+  },
+  "Transformer": {
+   "status": "pending"
+  },
+  "Persistence": {
+   "status": "pass",
+   "mean": 12.79,
+   "std": 1.13,
+   "target_mean": 12.79,
+   "target_std": 1.13,
+   "per_ec": [
+    12.575,
+    13.339,
+    13.36,
+    11.368,
+    12.707,
+    12.578,
+    12.04,
+    15.405,
+    12.635,
+    14.743,
+    15.191,
+    12.428,
+    12.045,
+    12.332,
+    12.273,
+    12.669,
+    12.239,
+    10.882,
+    12.02,
+    12.889
+   ]
+  }
+ },
+ "generated_utc": "2026-12-07T01:15:09+00:00",
+ "config": {
+  "dataset": "London LCL, authors' 20 ECs x 50 households (erc-fhv/loadforecasting @ c76bb45)",
+  "test": "2013-10-01..2013-12-31 (92 days)",
+  "metric": "nMAE % = MAE/mean(y)",
+  "std": "population std (ddof=0) over 20 ECs",
+  "tolerance_pp": 1.0
+ }
+}
